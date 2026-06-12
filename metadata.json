@@ -1,0 +1,6 @@
+{
+  "name": "Next-Gen Learning Dashboard",
+  "description": "A futuristic, highly animated student dashboard featuring a Bento grid layout, custom progress bars, and high-fidelity spring-physics animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

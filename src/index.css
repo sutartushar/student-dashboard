@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom styles for high-fidelity dark mode & glowing gradients */
+body {
+  background-color: #050507;
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 15, 20, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Custom mesh gradients for student cards */
+.gradient-mesh-cpu {
+  background-image: radial-gradient(at 10% 20%, rgba(59, 130, 246, 0.15) 0px, transparent 50%),
+                    radial-gradient(at 90% 80%, rgba(147, 51, 234, 0.12) 0px, transparent 50%);
+}
+
+.gradient-mesh-sparkles {
+  background-image: radial-gradient(at 20% 80%, rgba(147, 51, 234, 0.16) 0px, transparent 50%),
+                    radial-gradient(at 80% 20%, rgba(236, 72, 153, 0.12) 0px, transparent 50%);
+}
+
+.gradient-mesh-database {
+  background-image: radial-gradient(at 30% 10%, rgba(16, 185, 129, 0.14) 0px, transparent 50%),
+                    radial-gradient(at 70% 90%, rgba(59, 130, 246, 0.12) 0px, transparent 50%);
+}
+
+.gradient-mesh-layout {
+  background-image: radial-gradient(at 80% 30%, rgba(245, 158, 11, 0.14) 0px, transparent 50%),
+                    radial-gradient(at 20% 70%, rgba(239, 68, 68, 0.12) 0px, transparent 50%);
+}
+
+.gradient-mesh-fallback {
+  background-image: radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+                    radial-gradient(at 100% 100%, rgba(244, 63, 94, 0.1) 0px, transparent 50%);
+}
+
+.gradient-mesh-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.grain-overlay {
+  opacity: 0.015;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "uuid-1",
+    "title": "Advanced React Patterns & SSR",
+    "progress": 82,
+    "icon_name": "Cpu",
+    "created_at": "2026-06-08T16:23:12.950Z"
+  },
+  {
+    "id": "uuid-2",
+    "title": "Framer Motion Fluid Interactions",
+    "progress": 45,
+    "icon_name": "Sparkles",
+    "created_at": "2026-06-09T16:23:12.951Z"
+  },
+  {
+    "id": "uuid-3",
+    "title": "Next-Gen Database Modeling in Supabase",
+    "progress": 90,
+    "icon_name": "Database",
+    "created_at": "2026-06-10T16:23:12.951Z"
+  },
+  {
+    "id": "uuid-4",
+    "title": "Tailwind CSS Layout Composition",
+    "progress": 15,
+    "icon_name": "LayoutGrid",
+    "created_at": "2026-06-11T16:23:12.951Z"
+  }
+]
